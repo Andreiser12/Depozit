@@ -1,8 +1,13 @@
 .vs/
-[Bb]in/
-[Oo]bj/
-*.user
 Binaries/
 Intermediate/
 Saved/
 DerivedDataCache/
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+.vsconfig
