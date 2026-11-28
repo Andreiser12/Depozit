@@ -163,3 +163,14 @@ void UWarehouseSubsystem::GetPickablesNear(const FVector& Location, float Radius
 		}
 	}
 }
+
+void UWarehouseSubsystem::GetAllPickables(TArray<AActor*>& Out) const
+{
+	for (const TWeakObjectPtr<AActor>& Weak : Pickables)
+	{
+		if (AActor* Actor = Weak.Get())
+		{
+			Out.Add(Actor);
+		}
+	}
+}

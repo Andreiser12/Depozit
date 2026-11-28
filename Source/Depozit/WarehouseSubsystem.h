@@ -22,6 +22,9 @@ public:
 	/** Pickable actors whose location is within Radius of Location. */
 	void GetPickablesNear(const FVector& Location, float Radius, TArray<AActor*>& Out) const;
 
+	/** Every pickable actor currently in the world. */
+	void GetAllPickables(TArray<AActor*>& Out) const;
+
 	static bool IsPickable(const AActor* Actor);
 
 private:
